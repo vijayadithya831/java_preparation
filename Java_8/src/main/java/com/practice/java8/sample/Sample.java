@@ -6,22 +6,13 @@ import java.util.Map;
 public class Sample {
     public static void main(String args[]) {
 
-        String s1 = "Aa";
-        String s2 = "BB";
-        int hashCode1 = s1.hashCode();
-        int hashCode2 = s2.hashCode();
+        Map<Integer, String> map = new HashMap<>();
+        String s1 = map.put(1, "Vijay");
+        String s2 = map.put(1, "Adithya");
 
-        System.out.println("hashCode1: " + hashCode1);
-        System.out.println("hashCode2: " + hashCode2);
-
-        Map map = new HashMap();
-
-        map.put(s1, "Vijay");
-        map.put(s2, "Adithya");
-
-        System.out.println("map: " + map);
-        System.out.println("map.get(s1): " + map.get(s1));
-        System.out.println("map.get(s2): " + map.get(s2));
+        System.out.println(map.get(1));
+        System.out.println(s1);
+        System.out.println(s2);
 
     }
 }
