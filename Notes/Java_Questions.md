@@ -14,3 +14,12 @@ First, the hashcode is calculated for the key entered. And then, the bucket inde
 In java 7, the hashmap handles collision as linked list.
 
 In java 8, the hashmap converts the linked list into a red-black tree (self balancing binary search tree which ensures the time complexity to be O(log n) for search, insertion and deletion)
+
+### 6 characteristics to keep in mind while working with hashmap, hashtable, concurrrent hashmap, synchronized hashmap:
+
+1. Synchronization
+2. Locking
+3. No of threads allowed to access
+4. null keys and values
+5. type of iterator
+6. which environment to use safely
